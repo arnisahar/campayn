@@ -3,7 +3,7 @@
 
 ## Where Real People Drive Real Results
 
-https://campayn-one.vercel.app
+https://campayyn.vercel.app
 
 **Nobody watches ads anymore. Everyone watches creators.** We connect brands with influencers who actually reach people. Through:
 
@@ -129,4 +129,4 @@ The best brands are already making the switch. Every day you wait, your competit
 
 **Contract:** `0xE121b3613706daeab199598ef8B1CBeaDa811327`
 
-Launch your first campaign at https://campayn-one.vercel.app
+Launch your first campaign at https://campayyn.vercel.app
